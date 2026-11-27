@@ -1,4 +1,10 @@
 <?php 
+/* 
+Nama    : Muhammad Rasyid Ridho Al Fauzi
+Kelas   : TI 2B
+NPM     : 250202051
+*/
+
 require_once "koneksi.php";
 
 $id = $_GET["id"];

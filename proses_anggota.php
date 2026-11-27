@@ -1,4 +1,10 @@
 <?php
+/* 
+Nama    : Muhammad Rasyid Ridho Al Fauzi
+Kelas   : TI 2B
+NPM     : 250202051
+*/
+
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     header("Location: form_anggota.php");
     exit;

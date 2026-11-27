@@ -1,4 +1,10 @@
 <?php 
+/* 
+Nama    : Muhammad Rasyid Ridho Al Fauzi
+Kelas   : TI 2B
+NPM     : 250202051
+*/
+
 require_once "koneksi.php";
 
 $status = isset($_GET["status"]) ? (string) $_GET["status"] : "";

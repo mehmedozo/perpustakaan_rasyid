@@ -5,7 +5,10 @@ Kelas   : TI 2B
 NPM     : 250202051
 */
 
+session_start();
+
 require_once "koneksi.php";
+require_once "auth.php";
 
 $status = isset($_GET["status"]) ? (string) $_GET["status"] : "";
 
@@ -36,9 +39,16 @@ $hasil = mysqli_query($koneksi, $sql);
   <div class="nav">
     <a href="lihat_data_anggota.php">Daftar Anggota</a> |
     <a href="form_anggota.php">Pendaftaran Anggota Baru</a>
+    <form action="logout.php" method="post" style="display: inline;" 
+        onsubmit="return confirm('Apakah Anda yakin ingin logout?')">
+        <button type="submit">Logout</button>
+    </form>
+
   </div>
 
     <h1>Data Anggota Perpustakaan</h1>
+
+    
 
     <?php if($status === "hapus_berhasil") { ?>
         <div class="alert alert-berhasil">Data berhasil dihapus</div>
